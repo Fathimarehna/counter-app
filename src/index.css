@@ -1,0 +1,38 @@
+.countercontainer
+{
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background-color: rgb(182, 223, 57);
+  font-size: 40px;
+  width: 500px;
+  height: 500px;
+  padding-top: 10px;
+  border-radius: 50px;
+  align-items: center;
+  justify-content: center;
+ 
+
+}
+.countdisplay
+{
+  font-size: 6rem;
+}
+.btn
+{
+  width: 125px;
+  margin: 5px;
+  height: 50px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(255, 0, 0);
+  color: rgb(240, 248, 255);
+  cursor: pointer;
+  
+}
+.btn:hover
+{
+  background-color: rgba(255, 0, 0, 0.527);
+
+}
